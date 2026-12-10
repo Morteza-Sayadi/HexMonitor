@@ -57,25 +57,6 @@
 
 ---
 
-<div align="center">
-
-## 📖 Table of Contents | فهرست مطالب
-
-[🔥 What is HexMonitor?](#-what-is-hexmonitor--hexmonitor-چیه) •
-[🚀 Features](#-features--امکانات) •
-[🛠️ Built With](#️-built-with--ساختهشده-با) •
-[📥 Installation](#-installation--نصب) •
-[🎮 Usage](#-usage--استفاده) •
-[📌 Roadmap](#-roadmap--نقشه-راه) •
-[🤝 Contributing](#-contributing--مشارکت) •
-[❓ FAQ](#-faq--سوالات-متداول) •
-[👤 Author](#-author--سازنده) •
-[📝 License](#-license--لایسنس)
-
-</div>
-
----
-
 ## 🔥 What is HexMonitor? | HexMonitor چیه؟
 
 <div align="center">
